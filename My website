@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Mobile Website</title>
+  <style>
+    body {
+      background: lightyellow;
+      text-align: center;
+      font-family: Arial;
+    }
+    h1 { color: green; }
+  </style>
+</head>
+<body>
+  <h1>Welcome</h1>
+  <p>Ye meri choti website hai, mobile se banayi.</p>
+</body>
+</html>
